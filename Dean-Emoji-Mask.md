@@ -1,0 +1,1 @@
+[The blog post ](https://troubled-feverfew-aa9.notion.site/Assignment-1-Pre-trained-Models-18957a4143dd80f5990ff2b109834126?pvs=4)
