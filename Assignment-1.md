@@ -19,3 +19,4 @@ _(Your privacy is important to me. Please note this page is publicly viewable. Y
 * Fabri - [Interactive Book + Blog](https://olivine-moat-456.notion.site/Week-1-Machine-Learning-Datasets-Image-Classification-18a2e7baf50d80779826dec3e0fd5e9a?pvs=74)
 * Rajeshwari - [Image Classifier](https://editor.p5js.org/RajKotwal/sketches/ebBOiU5Zu), [Week-1 Blog](https://www.notion.so/WEEK-1-Exploring-Image-Classifier-with-MobileNet-18b56ea68e8580c491c9db6983c64afc?pvs=4)
 * Jinnie - [Week 1](https://jinnieinitp.notion.site/ML-week-01-18ce8d2bab5d80609ef3dcceb582b5ec?pvs=4)
+* Luna - [Plotter sugar]
