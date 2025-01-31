@@ -21,3 +21,4 @@ _(Your privacy is important to me. Please note this page is publicly viewable. Y
 * Jinnie - [Week 1](https://jinnieinitp.notion.site/ML-week-01-18ce8d2bab5d80609ef3dcceb582b5ec?pvs=4)
 * Luna - [Plotter sugar]
 * Lening - [Week1](https://repeated-cake-04e.notion.site/Week1-18bf20ffd85881b58bc0dafd4fef94a4?pvs=4)
+* Wallis - [week1](https://wallismb.notion.site/week-1-Introduction-18a0d61d5577805199aafc73626a2587?pvs=4)
