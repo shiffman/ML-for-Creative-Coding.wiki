@@ -15,3 +15,4 @@
 _(Your privacy is important to me. Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 * Your Name - [Assignment Title](url)
+* Dean - [Emoji Mask 1](https://troubled-feverfew-aa9.notion.site/Assignment-1-Pre-trained-Models-18957a4143dd80f5990ff2b109834126?pvs=4)
