@@ -16,3 +16,4 @@ _(Your privacy is important to me. Please note this page is publicly viewable. Y
 
 * Your Name - [Assignment Title](url)
 * Dean - [Emoji Mask 1](https://troubled-feverfew-aa9.notion.site/Assignment-1-Pre-trained-Models-18957a4143dd80f5990ff2b109834126?pvs=4)
+* Fabri - [Interactive Book + Blog](https://olivine-moat-456.notion.site/Week-1-Machine-Learning-Datasets-Image-Classification-18a2e7baf50d80779826dec3e0fd5e9a?pvs=74)
