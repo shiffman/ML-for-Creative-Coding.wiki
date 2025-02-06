@@ -14,4 +14,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 
-Dean - Improved emoji mask https://troubled-feverfew-aa9.notion.site/Assignment-2-Super-emoji-mask-1-825bdbf9f5ce4f9aa8c371be369f513b?pvs=4
+Dean - [Improved emoji mask ](https://troubled-feverfew-aa9.notion.site/Assignment-2-Super-emoji-mask-1-825bdbf9f5ce4f9aa8c371be369f513b?pvs=4)
