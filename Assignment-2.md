@@ -19,4 +19,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Fabri - [Projection Mapped Clothing](https://olivine-moat-456.notion.site/Week-2-Projection-Mapping-Clothes-1932e7baf50d804ea436c046389f960e?pvs=74)
 * Luna - [HandPoseML](https://lunachen-itp-nyu.notion.site/ML-handpose-facemash-bodypose-19371a8a396f8018831af061ff24e13e)
 * Rajeshwari - [Face Mesh](https://editor.p5js.org/RajKotwal/sketches/EmqG8pI1o), [Blog post](https://www.notion.so/WEEK-2-FACE-MESH-19356ea68e8580638869dec3288d38ed)
+* Nasif - [Realtime Facemesh UV Unwrapping](https://itp.nasif.co/classes/ml-creatives/#week-2)
 
