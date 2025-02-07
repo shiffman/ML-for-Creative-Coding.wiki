@@ -21,5 +21,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Nasif - [Realtime Facemesh UV Unwrapping](https://itp.nasif.co/classes/ml-creatives/#week-2)
 * Taigen - [Exploring Facial Recognition](https://slash-emu-5ca.notion.site/Week-2-Exploring-Facial-Recognition-18c154fb8e5780288206d5fc71e72f35)
 * Jinnie - [Draw with your nose!](https://editor.p5js.org/jinnie75/sketches/TUAqpw_Bi), [blog](https://jinnieinitp.notion.site/ML-02-Landmark-Models-18ce8d2bab5d8044b020de12e30c6fd1?pvs=4)
-* MJ - [Ring Pop!](https://editor.p5js.org/mango-jackson-gen1/sketches/qWbLlCUwZ)
+* MJ - [Ring Pop!](https://editor.p5js.org/mango-jackson-gen1/sketches/qWbLlCUwZ), [blog](https://www.notion.so/mjzhou/Homework2-Blog-Post-19381588630a80788770d5fb98c3cc94)
 
