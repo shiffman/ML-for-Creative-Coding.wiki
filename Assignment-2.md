@@ -21,5 +21,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Rajeshwari - [Face Mesh](https://editor.p5js.org/RajKotwal/sketches/EmqG8pI1o), [Blog post](https://www.notion.so/WEEK-2-FACE-MESH-19356ea68e8580638869dec3288d38ed)
 * Nasif - [Realtime Facemesh UV Unwrapping](https://itp.nasif.co/classes/ml-creatives/#week-2)
 * Taigen - [Exploring Facial Recognition](https://slash-emu-5ca.notion.site/Week-2-Exploring-Facial-Recognition-18c154fb8e5780288206d5fc71e72f35)
-* Jinnie - [Draw with your nose!] (https://github.com/shiffman/ML-for-Creative-Coding/wiki/Assignment-2)
+* Jinnie - [Draw with your nose!] (https://jinnieinitp.notion.site/ML-02-Landmark-Models-18ce8d2bab5d8044b020de12e30c6fd1?pvs=4)
 
