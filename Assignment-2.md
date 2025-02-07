@@ -17,4 +17,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Dean - [Improved emoji mask ](https://troubled-feverfew-aa9.notion.site/Assignment-2-Super-emoji-mask-1-825bdbf9f5ce4f9aa8c371be369f513b?pvs=4)
 * Lening - [blink camera](https://repeated-cake-04e.notion.site/Week2-18bf20ffd8588172843de2d3427dee76?pvs=4)
 * Fabri - [Projection Mapped Clothing](https://olivine-moat-456.notion.site/Week-2-Projection-Mapping-Clothes-1932e7baf50d804ea436c046389f960e?pvs=74)
+* Luna - [HandPoseML](https://lunachen-itp-nyu.notion.site/ML-handpose-facemash-bodypose-19371a8a396f8018831af061ff24e13e)
 
