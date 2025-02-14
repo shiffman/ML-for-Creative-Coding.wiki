@@ -15,4 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Luna - [Test--](https://lunachen-itp-nyu.notion.site/ML-Image-Segmentation-19371a8a396f8004929bdcc83e5d3d26)
 * Jin - [Jin-Public Sketches](https://yujinyi.notion.site/Jin-Public-Sketches-19aafaf7b68480589c17c25eb154e6f2?pvs=4)
 * I'm sorry too Daniel, I'll have mine ready for the next class 🙏 (Taigen)
-* Sammy - [Red Light, Green Light](https://gilded-hydrogen-a46.notion.site/Assignment-3-19988751f4828164b9b2ce71d8f326fb?pvs=4, https://editor.p5js.org/so939/sketches/pRpO2Wue0)
+* Sammy - [Red Light, Green Light](https://gilded-hydrogen-a46.notion.site/Assignment-3-19988751f4828164b9b2ce71d8f326fb?pvs=4)
