@@ -5,7 +5,7 @@
   📖 [McCulloch & Pitts (1943) – A Logical Calculus of the Ideas Immanent in Nervous Activity](https://doi.org/10.1007/BF02478259)  
 
 - **1949 – Hebb’s Learning Rule:**  
-  Donald Hebb proposes that neurons strengthen connections when they activate together frequently, introducing a key idea behind synaptic plasticity and learning.  
+  Donald Hebb proposes that neurons strengthen connections when they activate together frequently, introducing a key idea behind synaptic plasticity and learning. Hebb's Rule was a key early idea about how neurons might learn, but modern multi-layer perceptrons rely on error-driven learning (backpropagation), which is different.
   📖 [Hebb (1949) – *The Organization of Behavior*](https://pure.mpg.de/rest/items/item_2346268_3/component/file_2346267/content)  
 
 - **1957 – The Perceptron:**  
