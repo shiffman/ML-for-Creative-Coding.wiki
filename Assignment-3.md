@@ -10,5 +10,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Dean - [Astro Dancers 5000](https://troubled-feverfew-aa9.notion.site/Assignment-3-Astro-Dancer-5000-19657a4143dd80b3ab21f41365a3e29b?pvs=4)
 * Fabri - [BodySegmentation Experimentation](https://olivine-moat-456.notion.site/Week-3-Image-Segmentation-Models-1982e7baf50d804fbd52c2259be86103?pvs=74)
 * Lening - [Local Sam](https://repeated-cake-04e.notion.site/Week3-18bf20ffd85881f785c9d078414ac139?pvs=4)
-
+* Nasif - [Photogrammetry with Depth Estimation](https://itp.nasif.co/classes/ml-creatives/#week-3)
 * I'm so sorry Daniel I'll have mine ready for next class 🙏 (Jinnie)
