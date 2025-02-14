@@ -13,3 +13,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Nasif - [Photogrammetry with Depth Estimation](https://itp.nasif.co/classes/ml-creatives/#week-3)
 * I'm so sorry Daniel I'll have mine ready for next class 🙏 (Jinnie)
 * Luna - [Test--](https://lunachen-itp-nyu.notion.site/ML-Image-Segmentation-19371a8a396f8004929bdcc83e5d3d26)
+* Jin - [Jin-Public Sketches](https://yujinyi.notion.site/Jin-Public-Sketches-19aafaf7b68480589c17c25eb154e6f2?pvs=4)
