@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Lening - [Local Sam](https://repeated-cake-04e.notion.site/Week3-18bf20ffd85881f785c9d078414ac139?pvs=4)
 * Nasif - [Photogrammetry with Depth Estimation](https://itp.nasif.co/classes/ml-creatives/#week-3)
 * I'm so sorry Daniel I'll have mine ready for next class 🙏 (Jinnie)
+* Luna - [Test--](https://lunachen-itp-nyu.notion.site/ML-Image-Segmentation-19371a8a396f8004929bdcc83e5d3d26)
