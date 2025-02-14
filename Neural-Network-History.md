@@ -13,7 +13,7 @@ Frank Rosenblatt introduces the **perceptron**, a single-layer neural network th
 * 📖 [Rosenblatt (1958) – The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain](https://doi.org/10.1037/h0042519)  
 
 ### 1969 – Perceptron Limitations Identified
-* Marvin Minsky and Seymour Papert show that perceptrons cannot solve problems requiring non-linear decision boundaries (e.g., XOR). This contributed to skepticism about neural networks and played a role in the onset of the _**first AI Winter**_, a period of reduced funding and interest in neural network research.
+Marvin Minsky and Seymour Papert show that perceptrons cannot solve problems requiring non-linear decision boundaries (e.g., XOR). This contributed to skepticism about neural networks and played a role in the onset of the _**first AI Winter**_, a period of reduced funding and interest in neural network research.
 * 📖 [Minsky & Papert (1969) – *Perceptrons*](https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational)  
 
 ### 1986 – Backpropagation Revives Neural Networks
