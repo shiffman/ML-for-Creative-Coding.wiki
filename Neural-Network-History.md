@@ -5,7 +5,7 @@
   📖 [McCulloch & Pitts (1943) – A Logical Calculus of the Ideas Immanent in Nervous Activity](https://doi.org/10.1007/BF02478259)  
 
 - **1949 – Hebb’s Learning Rule:**  
-  Donald Hebb proposes that neurons strengthen connections when they activate together frequently, introducing a key idea behind synaptic plasticity and learning. Hebb's Rule was a key early idea about how neurons might learn, but modern multi-layer perceptrons rely on error-driven learning (backpropagation), which is different.
+  Donald Hebb proposes that neurons strengthen connections when they activate together frequently, introducing a key idea behind synaptic plasticity and learning. Hebb's Rule was an early idea about how neurons might learn, but modern multi-layer perceptrons rely on error-driven learning (backpropagation), which is different.
   📖 [Hebb (1949) – *The Organization of Behavior*](https://pure.mpg.de/rest/items/item_2346268_3/component/file_2346267/content)  
 
 - **1957 – The Perceptron:**  
@@ -13,12 +13,12 @@
   📖 [Rosenblatt (1958) – The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain](https://doi.org/10.1037/h0042519)  
 
 - **1969 – Perceptron Limitations Identified:**  
-  Marvin Minsky and Seymour Papert show that perceptrons cannot solve problems requiring non-linear decision boundaries (e.g., XOR). Their book discourages research on neural networks for over a decade.  
+  Marvin Minsky and Seymour Papert show that perceptrons cannot solve problems requiring non-linear decision boundaries (e.g., XOR). This contributed to skepticism about neural networks and played a role in the onset of the first AI Winter, a period of reduced funding and interest in neural network research.
   📖 [Minsky & Papert (1969) – *Perceptrons*](https://direct.mit.edu/books/monograph/3132/PerceptronsAn-Introduction-to-Computational)  
 
 - **1986 – Backpropagation Revives Neural Networks:**  
-  Geoffrey Hinton, David Rumelhart, and Ronald Williams demonstrate the effectiveness of **backpropagation**, enabling multi-layer networks to learn complex patterns.  
-  📖 [Rumelhart, Hinton, & Williams (1986) – Learning Representations by Back-Propagating Errors](https://www.nature.com/articles/323533a0)  
+  Geoffrey Hinton, David Rumelhart, and Ronald Williams demonstrate the effectiveness of **backpropagation**, enabling multi-layer networks to learn complex patterns. Despite backpropagation’s success, progress slowed in the late 1980s and 1990s due to computational limitations and lack of large datasets. Skepticism about neural networks resurfaced as they struggled to outperform traditional statistical methods, contributing to another AI Winter.
+📖 [Rumelhart, Hinton, & Williams (1986) – Learning Representations by Back-Propagating Errors](https://www.nature.com/articles/323533a0)  
 
 - **1997 – Long Short-Term Memory (LSTM):**  
   Sepp Hochreiter and Jürgen Schmidhuber introduce **LSTM**, a recurrent neural network variant designed to remember long-term dependencies by using gating mechanisms.  
