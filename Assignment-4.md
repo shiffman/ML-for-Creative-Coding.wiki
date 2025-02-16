@@ -1,6 +1,6 @@
 ## Reminders
 
-1. Review [Week 4: Training a Neural Network](https://github.com/shiffman/ML-for-Creative-Coding/tree/main/04-neural-network) and the [assignment prompt](https://github.com/shiffman/ML-for-Creative-Coding/tree/main/04-neural-network#-assignment).
+1. Review [Week 4: Training a Neural Network](https://github.com/shiffman/ML-for-Creative-Coding/tree/main/04-neural-networks) and the [assignment prompt](https://github.com/shiffman/ML-for-Creative-Coding/tree/main/04-neural-networks#-assignment).
 2. If possible, post your assignment by Thursday night, Feb 20
 
 ### Post your work
