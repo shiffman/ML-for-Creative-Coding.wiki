@@ -16,4 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jin - [Jin-Public Sketches](https://yujinyi.notion.site/Jin-Public-Sketches-19aafaf7b68480589c17c25eb154e6f2?pvs=4)
 * I'm sorry too Daniel, I'll have mine ready for the next class 🙏 (Taigen)
 * Sammy - [Red Light, Green Light](https://gilded-hydrogen-a46.notion.site/Assignment-3-19988751f4828164b9b2ce71d8f326fb?pvs=4), [Sketch](https://editor.p5js.org/so939/sketches/pRpO2Wue0)
-* Wallis - [Some retroreflection](https://wallismb.notion.site/week-3-Image-Segmentation-1a10d61d557780da928dc931f225568d?pvs=4
+* Wallis - [Some retroreflection](https://wallismb.notion.site/week-3-Image-Segmentation-1a10d61d557780da928dc931f225568d?pvs=4)
