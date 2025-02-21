@@ -15,4 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Andrew - [week 4 blog](https://literate-skate-d28.notion.site/Assignment-4-Feb-21-1a1770ecc5ba80dc9398e32a51ee1937?pvs=4)
 * Luna - [HalfSemesterProject](https://lunachen-itp-nyu.notion.site/Half-semester-project-1a171a8a396f8057a858e476f76623c9)
 * MJ - [2 Ideas - Maybe someone can help me narrow this down?](https://mjzhou.notion.site/Week-5-Project-Ideas-1a181588630a8019900bd1587a0f1f9a?pvs=73)
-* Sammy - [Hat Sizer] (https://gilded-hydrogen-a46.notion.site/Assignment-4-1a188751f4828176845af92781ccbd47?pvs=4)
+* Sammy - [Hat Sizer](https://gilded-hydrogen-a46.notion.site/Assignment-4-1a188751f4828176845af92781ccbd47?pvs=4)
