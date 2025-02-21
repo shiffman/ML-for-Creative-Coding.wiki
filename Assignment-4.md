@@ -10,3 +10,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Dean - [Idea](https://www.notion.so/Assignment-4-Idea-1a057a4143dd80298180eb64e3bb0c63?pvs=4)
 * LovelyA72 - [Neural Network for Prisoner's Dilemma](https://kmoene.com/blog/post/388.html)
 * Nasif - [Footmark to Pose Estimation](https://itp.nasif.co/classes/ml-creatives/#week-4)
+* Jinnie - [Idea Drafts](https://jinnieinitp.notion.site/ML-04-NN-19ae8d2bab5d806d8632e58df69a6bf3?pvs=4)
