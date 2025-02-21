@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Nasif - [Footmark to Pose Estimation](https://itp.nasif.co/classes/ml-creatives/#week-4)
 * Jinnie - [Idea Drafts](https://jinnieinitp.notion.site/ML-04-NN-19ae8d2bab5d806d8632e58df69a6bf3?pvs=4)
 * Rajeshwari - [Week 4 blog](https://shocking-opinion-a98.notion.site/WEEK-4-1a156ea68e858091b506e1e7eb82494f?pvs=4)
+* Andrew - [week 4 blog](https://literate-skate-d28.notion.site/Assignment-4-Feb-21-1a1770ecc5ba80dc9398e32a51ee1937?pvs=4)
