@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * MJ - [2 Ideas - Maybe someone can help me narrow this down?](https://mjzhou.notion.site/Week-5-Project-Ideas-1a181588630a8019900bd1587a0f1f9a?pvs=73)
 * Sammy - [Hat Sizer](https://gilded-hydrogen-a46.notion.site/Assignment-4-1a188751f4828176845af92781ccbd47?pvs=4)
 * Wallis - [“In Tandem” Project Idea](https://wallismb.notion.site/week-4-Training-a-Neural-Network-1a10d61d55778013be6bc54e4aeb8eac?pvs=4)
+* Fabri - [GenerativeGarment Experimentation](https://olivine-moat-456.notion.site/Tried-and-tried-again-1a82e7baf50d805b8c8ee9c49f3c2626?pvs=74)
