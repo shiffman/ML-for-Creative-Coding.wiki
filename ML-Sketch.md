@@ -8,7 +8,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Dean - [Improbable Words](https://troubled-feverfew-aa9.notion.site/Assignment-5-Improbable-Words-1af57a4143dd801bb803cee709e44380?pvs=4)
 * Fabri - [Generative Garb](https://olivine-moat-456.notion.site/Generative-Garb-1af2e7baf50d80718759f55f0413ad3f)
 * Lening -
-* Taigen -
+* Taigen -[Hand gesture painting](https://slash-emu-5ca.notion.site/Hand-Gesture-Painting-1af154fb8e578050b348c3aea8015141?pvs=4)
 * Luna -
 * Sammy - [2D word vector experiment](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-1af770ecc5ba80589be6cd46424ae69a)
 * BREAK
