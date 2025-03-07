@@ -7,6 +7,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Jin -
 * Dean -
 * Lening -
+* Taigen -
 * Luna -
 * Sammy -
 * Andrew -
@@ -19,4 +20,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Wallis -
 * Jinnie -
 * Nasif -
-* Taigen -
+
