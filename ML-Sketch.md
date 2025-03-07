@@ -5,7 +5,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Name - [Project Title](project url)
 * Muqing -
 * Jin - [Lifting Counter] ()
-* Dean -
+* Dean - [Improbable Words](https://troubled-feverfew-aa9.notion.site/Assignment-5-Improbable-Words-1af57a4143dd801bb803cee709e44380?pvs=4)
 * Lening -
 * Taigen -
 * Luna -
