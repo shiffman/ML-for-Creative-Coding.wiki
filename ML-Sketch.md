@@ -6,6 +6,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Muqing -
 * Jin - [Lifting Counter] ()
 * Dean - [Improbable Words](https://troubled-feverfew-aa9.notion.site/Assignment-5-Improbable-Words-1af57a4143dd801bb803cee709e44380?pvs=4)
+* Fabri - [Generative Garb](https://olivine-moat-456.notion.site/Generative-Garb-1af2e7baf50d80718759f55f0413ad3f)
 * Lening -
 * Taigen -
 * Luna -
@@ -15,7 +16,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * BREAK
 * Rajeshwari -
 * Timothy -
-* Fabri -
 * LovelyA72 -
 * Wallis -
 * Jinnie -
