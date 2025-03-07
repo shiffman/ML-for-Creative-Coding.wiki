@@ -18,6 +18,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * LovelyA72 -
 * Wallis -
 * Jinnie - [Work is always in Progress.....](https://jinnieinitp.notion.site/Mid-semester-Exercise-WIP-1afe8d2bab5d807da72fe2eafe1b31e4?pvs=4)
-* Nasif -
+* Nasif - [Footprint to Pose Estimation](https://itp.nasif.co/classes/ml-creatives/#week-5)
 * Timothy -
 
