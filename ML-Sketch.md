@@ -4,7 +4,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Muqing -
-* Jin -
+* Jin - [Lifting Counter] ()
 * Dean -
 * Lening -
 * Taigen -
