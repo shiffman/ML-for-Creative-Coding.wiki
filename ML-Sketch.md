@@ -12,12 +12,12 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sammy - [2D word vector experiment](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-1af770ecc5ba80589be6cd46424ae69a)
 * BREAK
 * Andrew -
-* MJ -
 * Rajeshwari -
 * LovelyA72 -
 * Wallis -
 * Jinnie - [Work is always in Progress.....](https://jinnieinitp.notion.site/Mid-semester-Exercise-WIP-1afe8d2bab5d807da72fe2eafe1b31e4?pvs=4)
 * Nasif - [Footmark to Pose Estimation](https://itp.nasif.co/classes/ml-creatives/#week-5)
+* MJ -
 ----
 * Muqing -
 * Timothy -
