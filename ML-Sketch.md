@@ -12,7 +12,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sammy - [2D word vector experiment](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-1af770ecc5ba80589be6cd46424ae69a)
 * BREAK
 * Andrew -
-* Rajeshwari -
+* Rajeshwari -[Project in progress](https://editor.p5js.org/RajKotwal/sketches/VZ8Dys8un) ,[Project blog](https://shocking-opinion-a98.notion.site/WEEK-7-Mid-Sem-1af56ea68e8580b09dcef2f3063658a3?pvs=4)
 * LovelyA72 -
 * Wallis -
 * Jinnie - [Work is always in Progress.....](https://jinnieinitp.notion.site/Mid-semester-Exercise-WIP-1afe8d2bab5d807da72fe2eafe1b31e4?pvs=4)
