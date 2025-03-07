@@ -17,7 +17,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Rajeshwari -
 * LovelyA72 -
 * Wallis -
-* Jinnie -
+* Jinnie - [Work is always in Progress.....](https://jinnieinitp.notion.site/Mid-semester-Exercise-WIP-1afe8d2bab5d807da72fe2eafe1b31e4?pvs=4)
 * Nasif -
 * Timothy -
 
