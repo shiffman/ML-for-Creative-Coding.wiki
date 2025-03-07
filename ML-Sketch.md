@@ -10,7 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Lening -
 * Taigen -
 * Luna -
-* Sammy -
+* Sammy - [2D word vector experiment](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-1af770ecc5ba80589be6cd46424ae69a)
 * Andrew -
 * MJ -
 * BREAK
