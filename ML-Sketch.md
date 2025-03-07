@@ -15,9 +15,9 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * MJ -
 * BREAK
 * Rajeshwari -
-* Timothy -
 * LovelyA72 -
 * Wallis -
 * Jinnie -
 * Nasif -
+* Timothy -
 
