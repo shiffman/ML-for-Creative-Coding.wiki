@@ -9,3 +9,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Name - [Title](url)
 * Luna - [HowToTrainAModelForArtist?](https://lunachen-itp-nyu.notion.site/ML-transformer-js-1bd71a8a396f8062bc04dceee41cd111)
+* Jinnie - [Pipeline Issues?](https://jinnieinitp.notion.site/ML-09-Transformers-js-1bde8d2bab5d80cca814c10efb840cd6?pvs=4)
