@@ -11,4 +11,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Luna - [HowToTrainAModelForArtist?](https://lunachen-itp-nyu.notion.site/ML-transformer-js-1bd71a8a396f8062bc04dceee41cd111)
 * Jinnie - [Model Loading Issues?](https://jinnieinitp.notion.site/ML-09-Transformers-js-1bde8d2bab5d80cca814c10efb840cd6?pvs=4)
 * Fabri - [Transformers.js implementation attempt](https://olivine-moat-456.notion.site/Transformers-js-attempt-1bd2e7baf50d801d9247fb131de30007)
+* LovelyA72 - [My ROFLcopter goes...](https://kmoene.com/blog/post/401.html)
 
