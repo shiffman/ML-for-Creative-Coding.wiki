@@ -12,4 +12,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jinnie - [Model Loading Issues?](https://jinnieinitp.notion.site/ML-09-Transformers-js-1bde8d2bab5d80cca814c10efb840cd6?pvs=4)
 * Fabri - [Transformers.js implementation attempt](https://olivine-moat-456.notion.site/Transformers-js-attempt-1bd2e7baf50d801d9247fb131de30007)
 * LovelyA72 - [My ROFLcopter goes...](https://kmoene.com/blog/post/401.html)
+* MJ - [Dear Miss Jane Austen](https://mjzhou.notion.site/Week-8-Project-A-Jane-Austen-Transformer-Js-1bd81588630a8086aef0db85c0b05466)
 
