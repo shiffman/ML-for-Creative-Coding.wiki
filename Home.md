@@ -6,3 +6,4 @@
 * [Assignment 4](Assignment-4) - Designing your own model!
 * [Machine Learning Sketch](ML-Sketch) - Due and shared in class Thursday, March 7
 * [Assignment 5](Assignment-5) - Transformers.js
+* [Assignment 6](Assignment-6) - Embeddings
