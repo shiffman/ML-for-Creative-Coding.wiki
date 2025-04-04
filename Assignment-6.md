@@ -9,3 +9,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Nasif - [Depth Estimation Playground](https://itp.nasif.co/classes/ml-creatives/#week-8)
 * Dean - [Setting Up a Flask Server](https://troubled-feverfew-aa9.notion.site/Flask-Server-Connection-1cb57a4143dd80b48e48ce712d5ccf4c?pvs=4)
+* MJ - [Chinese Characters Embeddings](https://mjzhou.notion.site/Week-9-Embedding-Chinese-Characters-1cb81588630a809cbf2af13e5e839969?pvs=73)
