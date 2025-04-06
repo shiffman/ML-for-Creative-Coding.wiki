@@ -5,5 +5,21 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Name - [Project Title](project url)
 
 ### April 11
+* Dean - 
+* Fabri - 
+* Jinnie - 
+* Jin
+* Lening - 
+* Wallis - 
+* Taigen - 
+* Nasif - 
 
 ### April 18
+* LovelyA72
+* Rajeshwari - 
+* Luna - 
+* MJ -
+* Sammy -
+* Andrew -
+* Muqing - 
+* Timothy -
