@@ -7,7 +7,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 ### April 11
 * Dean - [Deep Learning & Satellite Images ](https://troubled-feverfew-aa9.notion.site/Assignment-7-Project-Proposal-1d257a4143dd80beac70d31fdc4794a3?pvs=4)
 * Fabri - 
-* Jinnie - [Exploring Semantic Similarity] (https://jinnieinitp.notion.site/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4)
+* Jinnie - [Exploring Semantic Similarity](https://jinnieinitp.notion.site/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4)
 * Jin
 * Lening - 
 * Wallis - 
