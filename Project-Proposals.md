@@ -5,7 +5,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Name - [Project Title](project url)
 
 ### April 11
-* Dean - 
+* Dean - [Deep Learning & Satellite Images ](https://troubled-feverfew-aa9.notion.site/Assignment-7-Project-Proposal-1d257a4143dd80beac70d31fdc4794a3?pvs=4)
 * Fabri - 
 * Jinnie - 
 * Jin
