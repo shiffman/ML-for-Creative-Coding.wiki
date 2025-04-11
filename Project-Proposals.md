@@ -10,12 +10,12 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Jinnie - [Exploring Semantic Similarity](https://jinnieinitp.notion.site/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4)
 * Jin
 * Lening - 
-* Wallis - 
 * Taigen - [Handfish](https://slash-emu-5ca.notion.site/HandFish-Big-Fish-Eat-Small-Fish-Game-with-Gesture-Swimming-1d2154fb8e5780ed99cedd25cfa2a01d?pvs=4)
 * Nasif - 
 
 ### April 18
-* LovelyA72
+* Wallis - 
+* LovelyA72 - 
 * Rajeshwari - 
 * Luna - 
 * MJ -
