@@ -11,7 +11,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Jin
 * Lening - 
 * Wallis - 
-* Taigen - 
+* Taigen - [Handfish](https://slash-emu-5ca.notion.site/HandFish-Big-Fish-Eat-Small-Fish-Game-with-Gesture-Swimming-1d2154fb8e5780ed99cedd25cfa2a01d?pvs=4)
 * Nasif - 
 
 ### April 18
