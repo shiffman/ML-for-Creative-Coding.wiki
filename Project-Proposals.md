@@ -18,7 +18,6 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 ### April 18
 * Wallis - 
 * LovelyA72 - 
-* Luna - 
 * MJ -
 * Sammy -
 * Andrew -
