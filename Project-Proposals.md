@@ -17,9 +17,9 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 
 ### April 18
 * Wallis - 
+* Andrew - [Semantic Space Mapping / Averaging](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-Final-1d7770ecc5ba800f90f6cb21a08e3d4c?pvs=4)
 * LovelyA72 - 
 * MJ -
 * Sammy -
-* Andrew -
 * Muqing - 
 * Timothy -
