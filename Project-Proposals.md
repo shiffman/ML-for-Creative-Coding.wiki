@@ -19,7 +19,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Wallis - [An Ouroboros Generator: Research + Experimentation](https://wallismb.notion.site/ML-Final-Project-Proposal-1d90d61d55778068b809e7119c699737?pvs=4)
 * Andrew - [Semantic Space Mapping / Averaging](https://literate-skate-d28.notion.site/Semantic-Space-Experiment-Final-1d7770ecc5ba800f90f6cb21a08e3d4c?pvs=4)
 * LovelyA72 - [Arachnophobia Filter](https://kmoene.com/blog/post/414.html)
-* MJ - [Text Embedding Study] (https://mjzhou.notion.site/ML-Proposal-1-1d981588630a803dbfa0ce9c04a61afd)
+* MJ - [Text Embedding Study](https://mjzhou.notion.site/ML-Proposal-1-1d981588630a803dbfa0ce9c04a61afd)
 * Sammy -
 * Muqing - 
 * Timothy -
