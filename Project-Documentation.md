@@ -20,4 +20,4 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Nasif - 
 * Sammy -
 * Jin -
-* Fabri - 
+* Fabri - [Guccione Browser](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714)
