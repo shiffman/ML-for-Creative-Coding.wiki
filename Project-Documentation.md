@@ -16,7 +16,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Jinnie - 
 * LovelyA72 - 
 * Wallis - 
-* Dean -
+* Dean - [Its about the models you trained along the way JK YOLO](https://troubled-feverfew-aa9.notion.site/Its-about-the-models-your-trained-along-the-way-JK-YOLO-1e757a4143dd800c96d6ed3b37782b78?pvs=4)
 * Nasif - 
 * Sammy -
 * Jin -
