@@ -13,7 +13,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Lening - 
 * MJ - 
 * BREAK
-* Jinnie - 
+* Jinnie - [A drift thru semantic space.](https://www.notion.so/jinnieinitp/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4#1e7e8d2bab5d80e588b3e912c0be1808)
 * LovelyA72 - 
 * Wallis - 
 * Nasif - 
