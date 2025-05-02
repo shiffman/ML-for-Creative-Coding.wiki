@@ -19,5 +19,5 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Dean - [Its about the models you trained along the way JK YOLO](https://troubled-feverfew-aa9.notion.site/Its-about-the-models-your-trained-along-the-way-JK-YOLO-1e757a4143dd800c96d6ed3b37782b78?pvs=4)
 * Nasif - 
 * Sammy -
-* Jin - [Lifting Counter](https://yujinyi.notion.site/ML-for-Creative-final-1e7afaf7b68480de9293c783207561bd?pvs=4)
+* Jin - [⚽️ Lifting Counter](https://yujinyi.notion.site/ML-for-Creative-final-1e7afaf7b68480de9293c783207561bd?pvs=4)
 * Fabri - [Guccione Browser](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714)
