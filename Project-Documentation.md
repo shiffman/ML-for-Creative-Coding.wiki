@@ -16,7 +16,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Jinnie - [A drift thru semantic space.](https://www.notion.so/jinnieinitp/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4#1e7e8d2bab5d80e588b3e912c0be1808)
 * LovelyA72 - 
 * Wallis - 
-* Nasif - 
+* Nasif - [Live Diorama](https://itp.nasif.co/classes/ml-creatives/#final)
 * Sammy -
 * Jin - [⚽️ Lifting Counter](https://yujinyi.notion.site/ML-for-Creative-final-1e7afaf7b68480de9293c783207561bd?pvs=4)
 * Fabri - [Guccione Browser](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714) [Actual Site Click Here](https://guccione-browser-xc35f.ondigitalocean.app/)
