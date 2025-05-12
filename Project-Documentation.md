@@ -8,7 +8,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Andrew -
 * Muqing - 
 * Timothy -
-* Taigen -
+* Taigen -[Gesture Virtual Pet](https://slash-emu-5ca.notion.site/Gesture-Virtual-Pet-1e7154fb8e578036b0c3f24796948895?pvs=4)
 * Rajeshwari and Luna - 
 * Lening - 
 * MJ - 
