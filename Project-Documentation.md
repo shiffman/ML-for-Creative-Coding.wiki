@@ -14,7 +14,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * MJ - 
 * BREAK
 * Jinnie - [A drift thru semantic space.](https://www.notion.so/jinnieinitp/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4#1e7e8d2bab5d80e588b3e912c0be1808)
-* LovelyA72 - 
+* LovelyA72 - [Browser Image Classifier Plugin](https://docs.google.com/presentation/d/1ikHWspatwab-5evS3ArmlpcQSQzmMGOeppMcpro2pjM/edit?usp=sharing)
 * Wallis - 
 * Nasif - [Live Diorama](https://itp.nasif.co/classes/ml-creatives/#final)
 * Sammy -
