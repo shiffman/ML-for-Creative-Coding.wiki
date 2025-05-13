@@ -10,7 +10,7 @@ Final project presentations are Friday, May 2nd, during regular class time. Pres
 * Timothy -
 * Taigen -[Gesture Virtual Pet](https://slash-emu-5ca.notion.site/Gesture-Virtual-Pet-1e7154fb8e578036b0c3f24796948895?pvs=4)
 * Rajeshwari and Luna - 
-* Lening - 
+* Lening - [Omo in car robot](https://www.notion.so/Language-Modeless-1e746dba14848081b70ad52b145b744c?pvs=4)
 * MJ - 
 * BREAK
 * Jinnie - [A drift thru semantic space.](https://www.notion.so/jinnieinitp/ML-Final-1d2e8d2bab5d80d3bb3ef33696a771b5?pvs=4#1e7e8d2bab5d80e588b3e912c0be1808)
