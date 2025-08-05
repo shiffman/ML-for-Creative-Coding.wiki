@@ -12,7 +12,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/shiffman/M
 * Lening - 
 * Taigen - [Handfish](https://slash-emu-5ca.notion.site/HandFish-Big-Fish-Eat-Small-Fish-Game-with-Gesture-Swimming-1d2154fb8e5780ed99cedd25cfa2a01d?pvs=4)
 * Nasif - 
-* Rajeshwari and Luna(all the part of the project build including ideas, sketching, coding) - [Gather Your Plants](https://lunachen-itp-nyu.notion.site/Final-GatherYourPlants-Multi-people-interactive-nature-1cf71a8a396f80c8a5f6e227464f56ae)
+* Rajeshwari, Luna(Luna worked solo for all the part of the project build including ideas, sketching, coding) - [Gather Your Plants](https://lunachen-itp-nyu.notion.site/Final-GatherYourPlants-Multi-people-interactive-nature-1cf71a8a396f80c8a5f6e227464f56ae)
 
 
 ### April 18
